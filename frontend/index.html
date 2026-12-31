@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeFi Yield Aggregator (demo)</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.35rem;text-align:right}
+.warn{background:#fff3cd;padding:.75rem;border-radius:.5rem}</style></head><body>
+<h1>DeFi Yield Aggregator</h1>
+<p class="warn"><strong>Demo dashboard.</strong> Sample pools only — yields are illustrative,
+not live. DeFi yields vary and principal can be lost. Not financial advice.</p>
+<label>Capital <input id="capital" type="number" value="10000" min="1"></label>
+<label>Max risk (0-100) <input id="maxRisk" type="number" value="60" min="0" max="100"></label>
+<button id="run">Rank &amp; allocate</button>
+<p id="summary" role="status"></p>
+<table><thead><tr><th>Pool</th><th>Asset</th><th>Total APR% (base+reward)</th><th>APY%</th><th>Risk</th><th>Adj APY%</th><th>Allocation</th></tr></thead>
+<tbody id="rows"></tbody></table>
+<canvas id="chart" width="900" height="240" aria-label="Risk-adjusted APY chart"></canvas>
+<script src="app.js"></script>
+</body></html>
